@@ -1,0 +1,3 @@
+[2026-03-26 10:00:00] Login sucesso: user@email.com
+[2026-03-26 10:05:00] Logout: user@email.com
+[2026-03-26 10:10:00] Erro login: hacker@email.com[2026-03-26 20:36:27] Erro login: ana@gmail.com
